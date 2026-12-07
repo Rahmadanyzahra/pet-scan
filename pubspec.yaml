@@ -1,0 +1,37 @@
+name: login
+description: A Flutter app for login demo.
+
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.2.5+1
+  path: ^1.8.3
+  camera: ^0.10.0+4
+  cupertino_icons: ^1.0.2
+  google_ml_kit: ^0.18.0
+  google_mlkit_face_detection: ^0.11.1
+  audioplayers: ^5.2.1
+  image_picker: ^1.2.0
+  http: ^0.13.6
+  firebase_core: ^2.8.0
+  firebase_auth: ^4.4.0
+  cloud_firestore: ^4.5.0
+  firebase_storage: ^11.0.0
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/sounds/blink.mp3
